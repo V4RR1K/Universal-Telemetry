@@ -1,0 +1,6 @@
+To-Do:
+1) Start by loading and opening telemetry files
+2) Graph telemetry files
+
+Find good data source
+- Maybe make an extractor class where I can convert data I am trying to analyze into a consistent format
