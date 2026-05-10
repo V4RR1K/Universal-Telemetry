@@ -1,6 +1,18 @@
 To-Do:
 1) Start by loading and opening telemetry files
+    - DuckDB for LMU
 2) Graph telemetry files
 
 Find good data source
 - Maybe make an extractor class where I can convert data I am trying to analyze into a consistent format
+
+Work in jupyter notebooks first to get a sense for how to extract the data
+
+
+
+Project Ideas:
+1) Track map/showing where you are
+2) Tyre data
+3) ABS and TC triggers/recommendations given usage
+4) Locate consistent issues and advise on how to fix
+5) Track Car and setup changes, see how different setups affect time/driving style
