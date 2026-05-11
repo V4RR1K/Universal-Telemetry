@@ -12,3 +12,11 @@ Project Goals:
     - ACC
     - iRacing
     - Real MoTec?
+
+
+# Tech Stack
+Python
+- Juypter
+- Pandas
+- Matplotlib
+- duckdb 
